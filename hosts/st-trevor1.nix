@@ -28,6 +28,14 @@
     awscli2
     wasm-tools
     fastmod
+    coreutils
+    diffutils
+    findutils
+    moreutils
+    gnused
+    gnutar
+    gawk
+    xz
 
     (python3.withPackages (pythonPackages: [
       pythonPackages.lmdb
